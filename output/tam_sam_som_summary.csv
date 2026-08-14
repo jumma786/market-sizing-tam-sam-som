@@ -1,0 +1,6 @@
+metric,value_gbp_bn,method
+"TAM (top-down, global online language learning, median of 3 vendor estimates)",15.32,top-down
+"TAM (top-down, UK apportioned by GDP share)",0.54,top-down
+"SAM (top-down, UK online tutoring x language share)",0.57,top-down
+"SAM (bottom-up, population funnel)",1.68,bottom-up
+"SOM (2-6% of bottom-up SAM, 2-year horizon)",0.034 - 0.101,bottom-up
